@@ -1,5 +1,7 @@
 # islet
 
+中文 | [English](README.en.md)
+
 Windows 螢幕頂端的「動態島」膠囊，用 Rust 寫成。
 
 ## 功能
